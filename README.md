@@ -1,6 +1,6 @@
 # L-06: Distributed Tracing mit Jaeger
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new)
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/hellin-tech/L-06_Distributed-Tracing?quickstart=1)
 
 ## NovaTech Szenario
 
@@ -24,6 +24,6 @@ Ein Kundenauftrag dauert manchmal 8 Sekunden statt der ueblichen 500ms. Tom und 
 ```bash
 cd aufgaben
 docker compose up -d
-# Jaeger UI: http://localhost:16686
+# Jaeger UI: den weitergeleiteten Port 16686 (Globus-Symbol im VS Code Ports-Panel)
 python tracing_demo.py
 ```
